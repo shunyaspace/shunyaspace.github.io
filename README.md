@@ -1,10 +1,10 @@
 # Level Zero
 
-**A journey through space in your browser.** Scroll from tonight's sky back to the beginning of the universe, then through the Milky Way to our own Sun.
+**A journey through space in your browser.** Scroll from tonight's sky back to the beginning of the universe, then through the Milky Way to our own Sun. From there, visit every planet.
 
 ### [Open the site → shunyaspace.github.io](https://shunyaspace.github.io)
 
-[![The Milky Way as seen in Level Zero, with the place of the Sun marked](.github/images/milky-way.jpg)](https://shunyaspace.github.io/#milky-way)
+[![The Milky Way as seen in Level Zero, with the place of the Sun marked](.github/images/milky-way.jpg)](https://shunyaspace.github.io)
 
 Every scene is worked out live by your graphics card. The site uses no photos, videos or picture files; the images on this page are screenshots.
 
@@ -13,37 +13,49 @@ Every scene is worked out live by your graphics card. The site uses no photos, v
 | Page | What it shows |
 | --- | --- |
 | [The journey](https://shunyaspace.github.io) | Tonight's sky, the expansion of space, the Milky Way and the arrival at the Sun |
-| [The worlds](https://shunyaspace.github.io/worlds) | Earth, Saturn and a black hole, to turn and zoom |
-| [The solar system](https://shunyaspace.github.io/solar-system) | Where the planets are today, on their real orbits |
+| [The worlds](https://shunyaspace.github.io/worlds) | The Sun, all eight planets, the Moon, Pluto and a black hole, to turn and zoom |
+| [The solar system](https://shunyaspace.github.io/solar-system) | Every planet in 3D where it really is today, with facts and a way to visit each one |
 
 <table>
   <tr>
     <td width="50%"><a href="https://shunyaspace.github.io/#beginning"><img src=".github/images/expansion.jpg" alt="Glowing threads of matter in the early universe"></a></td>
-    <td width="50%"><a href="https://shunyaspace.github.io/worlds#black-hole"><img src=".github/images/black-hole.jpg" alt="A black hole bending the light of the disc around it"></a></td>
+    <td width="50%"><a href="https://shunyaspace.github.io/solar-system"><img src=".github/images/solar-system.jpg" alt="The planets on their orbits around the Sun"></a></td>
   </tr>
   <tr>
-    <td><a href="https://shunyaspace.github.io/worlds#earth"><img src=".github/images/earth.jpg" alt="Earth with clouds, city lights on the night side, and the Moon"></a></td>
-    <td><a href="https://shunyaspace.github.io/worlds#saturn"><img src=".github/images/saturn.jpg" alt="Saturn and its rings, with the moon Titan"></a></td>
+    <td><a href="https://shunyaspace.github.io/worlds#sun"><img src=".github/images/sun.jpg" alt="The Sun with dark spots and glowing loops at its edge"></a></td>
+    <td><a href="https://shunyaspace.github.io/worlds#mars"><img src=".github/images/mars.jpg" alt="Mars with its giant canyon"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://shunyaspace.github.io/worlds#earth"><img src=".github/images/earth.jpg" alt="Earth with clouds, and city lights on the night side"></a></td>
+    <td><a href="https://shunyaspace.github.io/worlds#jupiter"><img src=".github/images/jupiter.jpg" alt="Jupiter with its cloud bands and the Great Red Spot"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://shunyaspace.github.io/worlds#saturn"><img src=".github/images/saturn.jpg" alt="Saturn and its rings"></a></td>
+    <td><a href="https://shunyaspace.github.io/worlds#black-hole"><img src=".github/images/black-hole.jpg" alt="A black hole bending the light of the disc around it"></a></td>
   </tr>
 </table>
 
 ## How to move around
 
 - **The journey:** scroll, swipe, or use the arrow keys, Page Up, Page Down, Home and End.
-- **The worlds:** drag to turn, scroll to zoom.
-- **Speed and quality:** a button at the top of the journey and the worlds shows the live speed and lets you choose Full, Balanced or Light.
+- **The worlds:** drag to turn, scroll or pinch to zoom, click or tap to make a world react. Zoom in close and the surface is calculated again at the sharpness of your screen.
+- **The solar system:** click or tap a planet for its facts, then visit it. "True scale" shows the real distances.
+- **Read more** opens the information. **Close** or Escape puts it away.
+- **Speed and quality,** at the top of every page, shows the live speed and lets you choose Full, Balanced or Light.
 - If your device is set to reduce motion, the scenes stop moving by themselves.
+
+The first visit to a world takes a few seconds, because your device is calculating it.
 
 ## What is real and what is artistic
 
 | | |
 | --- | --- |
-| **Real** | 15,544 stars at their true places, with their brightness and colour. Planet positions, orbits and facts. Coastlines and the places of cities |
-| **Calculated** | The black hole: the paths of light around a black hole that does not spin, with ten times the mass of the Sun |
-| **Based on research** | The Milky Way: its bar, its two main arms and the place of the Sun follow NASA and JPL. The clouds inside the arms are artistic |
-| **Artistic** | The threads of the early universe, and the weather, lightning and auroras on Earth. They are not observations or live data |
+| **Real** | 15,544 stars at their true places, with their brightness and colour. Planet positions, orbits and facts. The mountains, canyons and craters of Mars and the Moon, from laser measurements by NASA. Coastlines and the places of cities on Earth |
+| **Calculated** | The black hole: the paths of light around a black hole that does not spin, with ten times the mass of the Sun. The finest details of every surface |
+| **Based on research** | The Milky Way: its bar, its two main arms and the place of the Sun. The look of Mercury, Venus, Jupiter, Saturn, Uranus, Neptune and Pluto. They follow what is known, but they are not maps |
+| **Artistic** | The threads of the early universe. The colours of Mars and the Moon. The weather, lightning and auroras on Earth. They are not observations or live data |
 
-Some distances and sizes are changed so that everything fits on a screen. The Moon and Titan, for example, are shown closer and larger than they are.
+Some things are changed so that they can be seen. Many moons are closer and larger than in life, mountains are drawn about twice as high, and the planets on the solar system page are not to scale.
 
 ## What you need
 
@@ -59,13 +71,15 @@ Built with [Next.js](https://nextjs.org), [React](https://react.dev), [three.js]
 
 ## Sources and credits
 
-- **Planets, moons and rings:** [NASA planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/) and [JPL Solar System Dynamics](https://ssd.jpl.nasa.gov)
+- **Planets, moons and rings:** [NASA planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), [NASA Science](https://science.nasa.gov/solar-system/) and [JPL Solar System Dynamics](https://ssd.jpl.nasa.gov)
+- **Heights of the Moon:** [MoonTopo2600p](https://doi.org/10.5281/zenodo.3870924) by M. A. Wieczorek, from NASA's LOLA laser, grid prepared by [Fatiando a Terra](https://github.com/fatiando), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: turned into spherical harmonics to degree 1000 and packed into `data/moon-heights.bin`
+- **Heights of Mars:** MarsTopo719 by M. A. Wieczorek, from NASA's MOLA laser, distributed with [SHTOOLS](https://github.com/SHTOOLS/SHTOOLS). Changed: packed into `data/mars-heights.bin`
 - **Stars:** the Hipparcos catalogue (ESA), prepared by [d3-celestial](https://github.com/ofrohn/d3-celestial)
 - **Milky Way:** [NASA/JPL-Caltech](https://science.nasa.gov/resource/the-milky-way-galaxy/)
 - **Coastlines and cities:** [Natural Earth](https://www.naturalearthdata.com), public domain
 - **Fonts:** [Albert Sans](https://github.com/usted/Albert-Sans) and [STIX Two](https://github.com/stipub/stixfonts), SIL Open Font License 1.1
 
-Level Zero is not connected with or endorsed by NASA, JPL or ESA.
+Level Zero is not connected with or endorsed by NASA, JPL, ESA or the authors above.
 
 <details>
 <summary>Licence of the star data (d3-celestial, BSD 3-Clause)</summary>
@@ -82,5 +96,23 @@ Redistribution and use in source and binary forms, with or without modification,
 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+</details>
+
+<details>
+<summary>Licence of the Mars heights (SHTOOLS, BSD 3-Clause)</summary>
+
+Copyright (c) 2005-2019, SHTOOLS
+All rights reserved
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+- Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+- Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+- Neither the name of SHTOOLS nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 </details>
