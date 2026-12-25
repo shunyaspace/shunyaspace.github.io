@@ -1,6 +1,6 @@
 # Level Zero
 
-**A journey through space in your browser.** Scroll from tonight's sky back to the beginning of the universe, then through the Milky Way to our own Sun. From there, visit every planet.
+**A journey through space in your browser.** Scroll from tonight's sky back to the beginning of the universe, then through the Milky Way to our own Sun. From there, visit every planet, 24 moons and small worlds, and the spacecraft around Earth and the Moon.
 
 ### [Open the site → shunyaspace.github.io](https://shunyaspace.github.io)
 
@@ -13,8 +13,11 @@ Every scene is worked out live by your graphics card. The site uses no photos, v
 | Page | What it shows |
 | --- | --- |
 | [The journey](https://shunyaspace.github.io) | Tonight's sky, the expansion of space, the Milky Way and the arrival at the Sun |
-| [The worlds](https://shunyaspace.github.io/worlds) | The Sun, all eight planets, the Moon, Pluto and a black hole, to turn and zoom |
-| [The solar system](https://shunyaspace.github.io/solar-system) | Every planet in 3D where it really is today, with facts and a way to visit each one |
+| [The worlds](https://shunyaspace.github.io/worlds) | The Sun, all eight planets, the Moon, Pluto, the asteroid belt, the Kuiper Belt and a black hole, to turn and zoom |
+| [Moons](https://shunyaspace.github.io/worlds#jupiter-moons) | 460 moons of the planets and Pluto on their orbits, and 21 of them up close, such as [Io](https://shunyaspace.github.io/worlds#io), [Titan](https://shunyaspace.github.io/worlds#titan) and [Phobos](https://shunyaspace.github.io/worlds#phobos) |
+| [Around Earth](https://shunyaspace.github.io/worlds#earth-orbit) | More than 19,600 satellites and pieces of debris, and a close look at the [Space Station](https://shunyaspace.github.io/worlds#station), [Hubble](https://shunyaspace.github.io/worlds#hubble) and others |
+| [Around the Moon](https://shunyaspace.github.io/worlds#moon-orbit) | The five spacecraft that study the Moon from orbit |
+| [The solar system](https://shunyaspace.github.io/solar-system) | Every planet in 3D where it really is today, with dwarf planets, 21,600 real asteroids and icy bodies, and facts |
 
 <table>
   <tr>
@@ -23,14 +26,22 @@ Every scene is worked out live by your graphics card. The site uses no photos, v
   </tr>
   <tr>
     <td><a href="https://shunyaspace.github.io/worlds#sun"><img src=".github/images/sun.jpg" alt="The Sun with dark spots and glowing loops at its edge"></a></td>
-    <td><a href="https://shunyaspace.github.io/worlds#mars"><img src=".github/images/mars.jpg" alt="Mars with its giant canyon"></a></td>
-  </tr>
-  <tr>
     <td><a href="https://shunyaspace.github.io/worlds#earth"><img src=".github/images/earth.jpg" alt="Earth with clouds, and city lights on the night side"></a></td>
-    <td><a href="https://shunyaspace.github.io/worlds#jupiter"><img src=".github/images/jupiter.jpg" alt="Jupiter with its cloud bands and the Great Red Spot"></a></td>
   </tr>
   <tr>
+    <td><a href="https://shunyaspace.github.io/worlds#mars"><img src=".github/images/mars.jpg" alt="Mars with its giant canyon"></a></td>
     <td><a href="https://shunyaspace.github.io/worlds#saturn"><img src=".github/images/saturn.jpg" alt="Saturn and its rings"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://shunyaspace.github.io/worlds#jupiter-moons"><img src=".github/images/jupiter-moons.jpg" alt="Jupiter with its four large moons on their orbits"></a></td>
+    <td><a href="https://shunyaspace.github.io/worlds#io"><img src=".github/images/io.jpg" alt="Io, a yellow moon with dark volcanoes, with Jupiter behind it"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://shunyaspace.github.io/worlds#earth-orbit"><img src=".github/images/earth-orbit.jpg" alt="Earth inside a cloud of thousands of satellites"></a></td>
+    <td><a href="https://shunyaspace.github.io/worlds#station"><img src=".github/images/station.jpg" alt="The International Space Station above Earth"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://shunyaspace.github.io/worlds#asteroids"><img src=".github/images/asteroids.jpg" alt="Grey rocks of the asteroid belt in sunlight"></a></td>
     <td><a href="https://shunyaspace.github.io/worlds#black-hole"><img src=".github/images/black-hole.jpg" alt="A black hole bending the light of the disc around it"></a></td>
   </tr>
 </table>
@@ -39,6 +50,7 @@ Every scene is worked out live by your graphics card. The site uses no photos, v
 
 - **The journey:** scroll, swipe, or use the arrow keys, Page Up, Page Down, Home and End.
 - **The worlds:** drag to turn, scroll or pinch to zoom, click or tap to make a world react. Zoom in close and the surface is calculated again at the sharpness of your screen.
+- **Moons, Satellites and Spacecraft:** these buttons on a planet's page pull the camera back to everything around it. Click or tap a name to fly there. The first word of the line at the bottom, with the arrow, leads back.
 - **The solar system:** click or tap a planet for its facts, then visit it. "True scale" shows the real distances.
 - **Read more** opens the information. **Close** or Escape puts it away.
 - **Speed and quality,** at the top of every page, shows the live speed and lets you choose Full, Balanced or Light.
@@ -50,12 +62,14 @@ The first visit to a world takes a few seconds, because your device is calculati
 
 | | |
 | --- | --- |
-| **Real** | 15,544 stars at their true places, with their brightness and colour. Planet positions, orbits and facts. The mountains, canyons and craters of Mars and the Moon, from laser measurements by NASA. Coastlines and the places of cities on Earth |
+| **Real** | 15,544 stars at their true places, with their brightness and colour. The orbits of planets, moons, asteroids, satellites and spacecraft, and all facts. The mountains, canyons and craters of Mars and the Moon, from laser measurements by NASA. Coastlines and the places of cities on Earth |
 | **Calculated** | The black hole: the paths of light around a black hole that does not spin, with ten times the mass of the Sun. The finest details of every surface |
-| **Based on research** | The Milky Way: its bar, its two main arms and the place of the Sun. The look of Mercury, Venus, Jupiter, Saturn, Uranus, Neptune and Pluto. They follow what is known, but they are not maps |
+| **Based on research** | The Milky Way: its bar, its two main arms and the place of the Sun. The look of the other planets, the moons and the small worlds: large craters, canyons and patches lie where they really are, the rest is made up in the same style. The size and layout of the spacecraft |
 | **Artistic** | The threads of the early universe. The colours of Mars and the Moon. The weather, lightning and auroras on Earth. They are not observations or live data |
 
-Some things are changed so that they can be seen. Many moons are closer and larger than in life, mountains are drawn about twice as high, and the planets on the solar system page are not to scale.
+Some things are changed so that they can be seen. Moons, satellites and asteroids are drawn larger and closer together than in life, time runs faster, and the planets on the solar system page are not to scale.
+
+The orbits of satellites and spacecraft were stored on 24 December 2026. The older they get, the less exact the places shown become.
 
 ## What you need
 
@@ -67,11 +81,13 @@ Some things are changed so that they can be seen. Many moons are closer and larg
 
 This repository holds the finished website files that GitHub Pages serves. They are generated, so they are not meant to be edited by hand.
 
-Built with [Next.js](https://nextjs.org), [React](https://react.dev), [three.js](https://threejs.org) and [GSAP](https://gsap.com).
+Built with [Next.js](https://nextjs.org), [React](https://react.dev), [three.js](https://threejs.org) and [GSAP](https://gsap.com). The shapes of the spacecraft and the uneven small worlds were made in [Blender](https://www.blender.org).
 
 ## Sources and credits
 
 - **Planets, moons and rings:** [NASA planetary fact sheets](https://nssdc.gsfc.nasa.gov/planetary/factsheet/), [NASA Science](https://science.nasa.gov/solar-system/) and [JPL Solar System Dynamics](https://ssd.jpl.nasa.gov)
+- **Orbits of moons, asteroids and dwarf planets, and of spacecraft at the Moon:** NASA/JPL-Caltech, [Solar System Dynamics](https://ssd.jpl.nasa.gov) and [Horizons](https://ssd.jpl.nasa.gov/horizons/). Changed: rounded, turned into other reference planes and packed
+- **Orbits of satellites and debris:** [CelesTrak](https://celestrak.org), from data of the United States Space Force. Changed: sorted into groups and packed
 - **Heights of the Moon:** [MoonTopo2600p](https://doi.org/10.5281/zenodo.3870924) by M. A. Wieczorek, from NASA's LOLA laser, grid prepared by [Fatiando a Terra](https://github.com/fatiando), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: turned into spherical harmonics to degree 1000 and packed into `data/moon-heights.bin`
 - **Heights of Mars:** MarsTopo719 by M. A. Wieczorek, from NASA's MOLA laser, distributed with [SHTOOLS](https://github.com/SHTOOLS/SHTOOLS). Changed: packed into `data/mars-heights.bin`
 - **Stars:** the Hipparcos catalogue (ESA), prepared by [d3-celestial](https://github.com/ofrohn/d3-celestial)
@@ -79,7 +95,7 @@ Built with [Next.js](https://nextjs.org), [React](https://react.dev), [three.js]
 - **Coastlines and cities:** [Natural Earth](https://www.naturalearthdata.com), public domain
 - **Fonts:** [Albert Sans](https://github.com/usted/Albert-Sans) and [STIX Two](https://github.com/stipub/stixfonts), SIL Open Font License 1.1
 
-Level Zero is not connected with or endorsed by NASA, JPL, ESA or the authors above.
+Level Zero is not connected with or endorsed by NASA, JPL, ESA, CelesTrak or the authors above.
 
 <details>
 <summary>Licence of the star data (d3-celestial, BSD 3-Clause)</summary>
