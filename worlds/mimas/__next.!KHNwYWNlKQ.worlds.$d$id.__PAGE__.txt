@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+b:"/_next/static/chunks/14u4o8kqxj2on.js"
+c:"/_next/static/chunks/3g1dwp-tikeug.js"
+d:"/_next/static/chunks/0ysjrz9hmingg.js"
+e:"/_next/static/chunks/1v2-cwxme2ry9.js"
+f:I[31891,["$2","$b","$c","$d","$e"],"Space"]
+1c:"ViewportBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+20:"$Sreact.suspense"
+:HL["/_next/static/chunks/2mnwp0x5s_9jd.css","style"]
+7:T460,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://shunyaspace.github.io/#site","url":"https://shunyaspace.github.io","name":"Level Zero","alternateName":["Level Zero 3D","Level Zero Space"],"description":"Scroll from tonight’s sky back to the beginning of the universe, through the Milky Way, past the Sun and every planet, out to a black hole. Turn 50 worlds in 3D and find all 460 known moons. Everything is calculated live on your graphics card.","inLanguage":"en"},{"@type":"WebApplication","name":"Level Zero","url":"https://shunyaspace.github.io","description":"Scroll from tonight’s sky back to the beginning of the universe, through the Milky Way, past the Sun and every planet, out to a black hole. Turn 50 worlds in 3D and find all 460 known moons. Everything is calculated live on your graphics card.","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"A browser with WebGL 2 and a graphics card","isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"USD"},"image":"https://shunyaspace.github.io/share.png"}]}9:X
+18:X
+18:C
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L1a","p":"$@1b","v":null,"s":"$9"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"mimas","s":[]},"h":131168,"d":{"r":"$L16","p":"$@17","v":"$18","s":"$9"},"c":"$Q19"}]]
+12:[["children",{"s":"worlds","h":262240,"d":{"r":"$L13","p":"$@14","v":null,"s":"$9"},"c":"$Q15"}]]
+a:[["children",{"s":"(space)","h":262240,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/14u4o8kqxj2on.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3g1dwp-tikeug.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0ysjrz9hmingg.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1v2-cwxme2ry9.js","async":true}]],["$","$Lf",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"grid min-h-dvh place-items-center px-5 text-center","children":"$L10"}],[]]}]}]]}],"p":"$@11","v":null,"s":"$9"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2mnwp0x5s_9jd.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if((!localStorage.getItem(\"level-zero-seen\")||/[?&]loader\\b/.test(location.search))&&!/bot|crawl|spider|slurp|preview|lighthouse/i.test(navigator.userAgent))document.documentElement.dataset.first=\"\"}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"grid min-h-dvh place-items-center px-5 text-center","children":["$","div",null,{"className":"flex flex-col items-center gap-3","children":[["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":true,"fill":"currentColor","className":"mark overflow-visible size-24 md:size-32","children":[["$","path",null,{"className":"mark-ring","fillRule":"evenodd","d":"M15.5 32a16.5 16.5 0 1 1 33 0a16.5 16.5 0 1 1 -33 0zM18.6 33.75a13.4 13.4 0 1 0 26.8 0a13.4 13.4 0 1 0 -26.8 0z"}],["$","path",null,{"className":"mark-left","d":"M0.5 32Q6.6 31.62 12.7 30.65V33.35Q6.6 32.38 0.5 32z"}],["$","path",null,{"className":"mark-right","d":"M63.5 32Q57.4 31.62 51.3 30.65V33.35Q57.4 32.38 63.5 32z"}]]}],["$","h1",null,{"className":"font-name text-[32px] leading-[1.1] md:text-[52px]","children":"Nothing here but space"}],["$","p",null,{"className":"max-w-[420px] text-[15px] leading-[1.5] text-dim md:text-[18px]","children":"This address leads nowhere. The worlds are where they always were."}],["$","nav",null,{"className":"mt-2 flex flex-wrap justify-center gap-x-7 text-[16px] leading-[44px]","children":[["$","$L6",null,{"href":"/","className":"underline underline-offset-4","children":"To the beginning"}],["$","$L6",null,{"href":"/solar-system","className":"underline underline-offset-4","children":"Solar system"}]]}]]}]}],[]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$7"}}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#000000"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mimas, moon of Saturn, in 3D | Level Zero"}],["$","meta","1",{"name":"description","content":"Turn and zoom Mimas in real-time 3D. One crater, Herschel, is a third as wide as the whole moon. A slightly harder hit would have broken Mimas to pieces."}],"$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39"]}]}],null]}],"$L3a"]}],"p":"$@3b","v":null,"s":"$9"}},"u":"$@3c","b":"pb2rDpZDUSnPupyzIkof0"}
+3d:"/_next/static/chunks/1t4i_8ahk6b5p.js"
+3e:"/_next/static/chunks/0l0b-opv8fe2q.js"
+3f:I[46024,["$2","$b","$c","$d","$e","$3d","$3e"],"Explorer"]
+41:I[97367,["$2"],"OutletBoundary"]
+43:I[27201,["$2"],"IconMark"]
+10:["$","div",null,{"className":"flex flex-col items-center gap-3","children":[["$","svg",null,{"viewBox":"0 0 64 64","aria-hidden":true,"fill":"currentColor","className":"mark overflow-visible size-24 md:size-32","children":[["$","path",null,{"className":"mark-ring","fillRule":"evenodd","d":"M15.5 32a16.5 16.5 0 1 1 33 0a16.5 16.5 0 1 1 -33 0zM18.6 33.75a13.4 13.4 0 1 0 26.8 0a13.4 13.4 0 1 0 -26.8 0z"}],["$","path",null,{"className":"mark-left","d":"M0.5 32Q6.6 31.62 12.7 30.65V33.35Q6.6 32.38 0.5 32z"}],["$","path",null,{"className":"mark-right","d":"M63.5 32Q57.4 31.62 51.3 30.65V33.35Q57.4 32.38 63.5 32z"}]]}],["$","h1",null,{"className":"font-name text-[32px] leading-[1.1] md:text-[52px]","children":"Nothing here but space"}],["$","p",null,{"className":"max-w-[420px] text-[15px] leading-[1.5] text-dim md:text-[18px]","children":"This address leads nowhere. The worlds are where they always were."}],["$","nav",null,{"className":"mt-2 flex flex-wrap justify-center gap-x-7 text-[16px] leading-[44px]","children":[["$","$L6",null,{"href":"/","className":"underline underline-offset-4","children":"To the beginning"}],["$","$L6",null,{"href":"/solar-system","className":"underline underline-offset-4","children":"Solar system"}]]}]]}]
+13:["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/1t4i_8ahk6b5p.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0l0b-opv8fe2q.js","async":true}]],[["$","$L3f",null,{}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]]}]
+16:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}]
+40:T4a4,{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://shunyaspace.github.io/worlds/mimas","url":"https://shunyaspace.github.io/worlds/mimas","name":"Mimas, moon of Saturn, in 3D | Level Zero","description":"One crater, Herschel, is a third as wide as the whole moon. A slightly harder hit would have broken Mimas to pieces.","inLanguage":"en","isPartOf":{"@id":"https://shunyaspace.github.io/#site"},"primaryImageOfPage":"https://shunyaspace.github.io/share.png","about":{"@type":"Thing","name":"Mimas","description":"Mimas, a small icy moon with one giant crater"},"learningResourceType":"3D simulation"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Level Zero","item":"https://shunyaspace.github.io"},{"@type":"ListItem","position":2,"name":"Worlds","item":"https://shunyaspace.github.io/worlds"},{"@type":"ListItem","position":3,"name":"Saturn","item":"https://shunyaspace.github.io/worlds/saturn"},{"@type":"ListItem","position":4,"name":"Moons of Saturn","item":"https://shunyaspace.github.io/worlds/saturn-moons"},{"@type":"ListItem","position":5,"name":"Mimas","item":"https://shunyaspace.github.io/worlds/mimas"}]}]}1a:["$","$1","c",{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$40"}}],null,["$","$L41",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@42"}]}]]}]
+21:["$","meta","2",{"name":"application-name","content":"Level Zero"}]
+22:["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}]
+23:["$","meta","4",{"name":"keywords","content":"3D solar system,interactive universe,planets in 3D,moons of Jupiter,moons of Saturn,black hole simulation,Space Station,Milky Way,astronomy,WebGL,three.js"}]
+24:["$","meta","5",{"name":"robots","content":"index, follow"}]
+25:["$","meta","6",{"name":"googlebot","content":"max-image-preview:large, max-snippet:-1"}]
+26:["$","meta","7",{"name":"category","content":"education"}]
+27:["$","link","8",{"rel":"canonical","href":"https://shunyaspace.github.io/worlds/mimas"}]
+28:["$","meta","9",{"property":"og:title","content":"Mimas, moon of Saturn, in 3D | Level Zero"}]
+29:["$","meta","10",{"property":"og:description","content":"Turn and zoom Mimas in real-time 3D. One crater, Herschel, is a third as wide as the whole moon. A slightly harder hit would have broken Mimas to pieces."}]
+2a:["$","meta","11",{"property":"og:url","content":"https://shunyaspace.github.io/worlds/mimas"}]
+2b:["$","meta","12",{"property":"og:site_name","content":"Level Zero"}]
+2c:["$","meta","13",{"property":"og:locale","content":"en"}]
+2d:["$","meta","14",{"property":"og:image","content":"https://shunyaspace.github.io/share.png"}]
+2e:["$","meta","15",{"property":"og:image:width","content":"1200"}]
+2f:["$","meta","16",{"property":"og:image:height","content":"630"}]
+30:["$","meta","17",{"property":"og:image:alt","content":"Level Zero: a ring of light lying on a level line, with the Sun, the planets and a black hole as small beads below it"}]
+31:["$","meta","18",{"property":"og:type","content":"website"}]
+32:["$","meta","19",{"name":"twitter:card","content":"summary_large_image"}]
+33:["$","meta","20",{"name":"twitter:title","content":"Mimas, moon of Saturn, in 3D | Level Zero"}]
+34:["$","meta","21",{"name":"twitter:description","content":"Turn and zoom Mimas in real-time 3D. One crater, Herschel, is a third as wide as the whole moon. A slightly harder hit would have broken Mimas to pieces."}]
+35:["$","meta","22",{"name":"twitter:image","content":"https://shunyaspace.github.io/share.png"}]
+36:["$","link","23",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}]
+37:["$","link","24",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}]
+38:["$","link","25",{"rel":"apple-touch-icon","href":"/apple-icon.png","sizes":"180x180"}]
+39:["$","$L43","26",{}]
+3a:["$","meta",null,{"name":"next-size-adjust","content":""}]
+9:300
+42:null
+3c:true
+9:C
+17:"$undefined"
+14:"$undefined"
+11:"$undefined"
+8:"$undefined"
+3b:"$undefined"
+1b:"$undefined"
